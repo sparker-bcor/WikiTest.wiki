@@ -1,0 +1,3 @@
+Welcome to the WikiTest wiki!
+
+This is a test. This is only a test
